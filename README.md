@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Mariana Malagón</h1>
-<h3 align="center">Networks • Cybersecurity • Software Development • AI & Data Science</h3>
+<h3 align="center">Cybersecurity • Networks • Software Architecture • AI & Data Science</h3>
 
 <p align="center">
   <a href="https://github.com/marianamalagon11">GitHub</a> •
@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Main%20Focus-Networks%20%26%20Cybersecurity-f472b6?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Also-Software%20Development-f9a8d4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Main%20Focus-Cybersecurity%20%26%20Networks-f472b6?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Also-Software%20Architecture-f9a8d4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Also-AI%20%26%20Data%20Science-ec4899?style=for-the-badge" />
 </p>
 
@@ -16,10 +16,17 @@
 
 ## About Me
 
-My main interest is in **Networks and Cybersecurity**.  
-I also focus on **Software Development**, as well as **AI and Data Science**.
+My main focus is **Cybersecurity**, built through technical electives (Cybersecurity, Cyber Threat Intelligence), my research seminar, and the **Architecture & Security Research Group**.
+I also work on **Software Architecture** (distributed systems, concurrency, cloud deployment) and **AI & Data Science** (RAG, neural networks, fine-tuning small language models).
 
-I continuously build academic and personal projects that combine secure development practices, software engineering, and intelligent systems.
+- Teaching assistant for **Fundamentals of Information Security**
+- Member of the **Architecture & Security Research Group**
+- Part of the team behind **U•link**, winner of the **All Stars** contest
+
+### Certifications
+- Introduction to Cybersecurity — **Cisco Networking Academy**
+- Ethical Hacking — **HackerMentor**
+- AWS Academy Cloud Security Foundations — **AWS Academy** *(in progress)*
 
 ---
 
@@ -28,8 +35,27 @@ I continuously build academic and personal projects that combine secure developm
 ### Languages
 ![Java](https://img.shields.io/badge/Java-f59e0b?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3b82f6?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-0ea5e9?style=for-the-badge&logo=databricks&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2563eb?style=for-the-badge&logo=typescript&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-6366f1?style=for-the-badge&logo=powershell&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-111827?style=for-the-badge&logo=gnu-bash&logoColor=white)
+
+### Frameworks & Libraries
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-16a34a?style=for-the-badge&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-0891b2?style=for-the-badge&logo=react&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-e11d48?style=for-the-badge&logo=streamlit&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-f97316?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-ea580c?style=for-the-badge&logo=tensorflow&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1f2937?style=for-the-badge&logo=langchain&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-111827?style=for-the-badge&logo=ollama&logoColor=white)
+
+### Cloud & Databases
+![AWS](https://img.shields.io/badge/AWS-f59e0b?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-2563eb?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle%20Cloud-dc2626?style=for-the-badge&logo=oracle&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1d4ed8?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-b91c1c?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-0284c7?style=for-the-badge&logo=docker&logoColor=white)
 
 ### Operating Systems
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-1f2937?style=for-the-badge&logo=kalilinux&logoColor=white)
@@ -38,108 +64,54 @@ I continuously build academic and personal projects that combine secure developm
 ![Solaris](https://img.shields.io/badge/Solaris-dc2626?style=for-the-badge&logo=oracle&logoColor=white)
 ![Slackware](https://img.shields.io/badge/Slackware-111827?style=for-the-badge&logo=slackware&logoColor=white)
 
-### Virtualization & Networking
+### Virtualization
 ![VMware](https://img.shields.io/badge/VMware-4b5563?style=for-the-badge&logo=vmware&logoColor=white)
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-1d4ed8?style=for-the-badge&logo=virtualbox&logoColor=white)
 
 ### Tools
 ![Git](https://img.shields.io/badge/Git-b91c1c?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078d4?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-2563eb?style=for-the-badge&logo=jira&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-a855f7?style=for-the-badge&logo=figma&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-2563eb?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ### Core Competencies
-- Networks and Cybersecurity
-- Object-Oriented Programming (OOP)
-- Database Systems (Oracle Cloud, DBMS)
-- CI/CD security and secrets management
-- Machine Learning and Neural Networks
+- Cybersecurity and Cyber Threat Intelligence (MITRE ATT&CK, Diamond Model, STIX/TAXII, NIST CSF)
+- AI security (prompt injection, LLM evaluation)
+- Database security and CI/CD secrets management
+- Software architecture, concurrency, and distributed systems
+- Machine Learning, Neural Networks, RAG, and LLM fine-tuning
 
 ---
 
-## Projects by Class
+## Featured Projects
 
-### CLASES - Object-Oriented Development
+### Cybersecurity
 
-Core object-oriented programming projects applying SOLID principles and design patterns.
-
-- **[SilkRoad](https://github.com/marianamalagon11/SilkRoad)** - Initial object-oriented development project
-- **[BadDopoCream](https://github.com/marianamalagon11/BadDopoCream)** - Final object-oriented development project
-
----
-
-### DOSW - Software Development
-
-Labs and course projects focused on software architecture, design patterns, and best practices.
-
-- **[DOSW-Lab1-2026-1-MarianaMalagon-DavidCorrea](https://github.com/marianamalagon11/DOSW-Lab1-2026-1-MarianaMalagon-DavidCorrea)** - DOSW Lab 1 (2026-1)
-- **[DOSW-Bootcamp-Laboratorio-02_2026](https://github.com/marianamalagon11/DOSW-Bootcamp-Laboratorio-02_2026)** - DOSW Lab 2 (2026-1)
-- **[DOSW_LAB03_Bootcamp_MJS](https://github.com/marianamalagon11/DOSW_LAB03_Bootcamp_MJS)** - Bootcamp Lab 3
-- **[DOSW_Lab4_MJS](https://github.com/marianamalagon11/DOSW_Lab4_MJS)** - DOSW Lab 4
-- **[DOSW-Library](https://github.com/marianamalagon11/DOSW-Library)** - DOSW Library project
-- **[BitacoraDOSW_MarianaMalagon](https://github.com/marianamalagon11/BitacoraDOSW_MarianaMalagon)** - Learning log / development journal
-
----
-
-### FDSI - Fundamentals of Information Security
-
-Projects focused on information security, cryptography, and data protection.
-
+- **[analyst-in-the-middle](https://github.com/marianamalagon11/analyst-in-the-middle)** - Prompt injection against LLM-based CTI analysts: poisoning threat reports to fool the model and evaluating defenses. Runs local 7–8B models with Ollama. *(Cyber Threat Intelligence final project)*
+- **[ms-sql-security-ia](https://github.com/marianamalagon11/ms-sql-security-ia)** - Two-phase security assessment for MS-SQL: a proactive phase that analyzes scripts before execution (`sqlglot` parser, rule engine, risk and escalation matrices) and a reactive phase that detects anomalies in executed transactions with logistic regression. Streamlit dashboard. *(Cybersecurity course project)*
 - **[Kryptos-Terra_FDSI](https://github.com/marianamalagon11/Kryptos-Terra_FDSI)** - Three-layer security solution for Terraform lifecycle protection, including credential leak prevention, automated CI/CD scanning, and centralized secrets management.
+- **[RedBluePassword](https://github.com/marianamalagon11/RedBluePassword)** - Interactive educational web app for cybersecurity learning through password attack simulations, stronger credential practices, and MFA. *(Architecture & Security Research Group)*
+- **AnonRoute** *(research, in progress)* - Anonymous browser with a pluggable transport (own overlay network or Tor) and a leak-testing bench. *(Architecture & Security Research Group)*
 
-### Architecture & Security Research Group
+### AI & Data Science
 
-- **[RedBluePassword](https://github.com/marianamalagon11/RedBluePassword)** - Interactive educational web app for cybersecurity learning through password attack simulations, stronger credential practices, and MFA.
-
----
-
-### PTIA - Programming and Artificial Intelligence
-
-Labs and projects in machine learning, neural networks, and data analysis.
-
-- **[PTIA_LAB1_DT](https://github.com/marianamalagon11/PTIA_LAB1_DT)** - Lab 1: Decision Trees
-- **[PTIA_LAB2_RN](https://github.com/marianamalagon11/PTIA_LAB2_RN)** - Lab 2: Neural Networks
-- **[PTIA_LAB3_AdvSearch](https://github.com/marianamalagon11/PTIA_LAB3_AdvSearch)** - Lab 3: Advanced Search
-- **[PTIA_LAB4_KB](https://github.com/marianamalagon11/PTIA_LAB4_KB)** - Lab 4: Adversarial Search
-- **[PTIA-MediFinder](https://github.com/marianamalagon11/PTIA-MediFinder)** - AI project applied to medicine for information search and analysis
-
----
-
-### SGBD - Database Management Systems
-
-Applications and tools for database administration and analysis.
-
-- **[SGBD_Application_Python](https://github.com/marianamalagon11/SGBD_Application_Python)** - Python application for database systems management
-- **[ADAPTATION_SGBD_application](https://github.com/marianamalagon11/ADAPTATION_SGBD_application)** - Java application adaptation for Oracle Cloud
-- **[SCHEMASPY_DBOracleCloud](https://github.com/marianamalagon11/SCHEMASPY_DBOracleCloud)** - SchemaSpy tool for Oracle Cloud database analysis
-
----
-
-### TDSE - Transformaciones Digitales y Soluciones Empresariales
-
-Enterprise architecture, cloud deployment, and applied AI/ML labs, from a sequential HTTP server to neural networks and RAG systems.
-
-- **[TDSE_HttpServer](https://github.com/marianamalagon11/TDSE_HttpServer)** - Sequential Java HTTP server built from raw sockets (no framework), serving static resources and hardcoded services, deployed to AWS EC2 to study the limits of a single-threaded server.
+- **[traductor-jerga-dialectal-slm](https://github.com/Anderfg13/traductor-jerga-dialectal-slm)** - Spanish–English slang and dialect translator: LoRA fine-tuning of a small language model on synthetic data from three LLMs, model merging (TIES/DARE, multi-teacher distillation), BLEU/chrF evaluation, and a REST API deployed on Hugging Face Spaces. My role: repository structure, synthetic data prompt design, fine-tuning coordination, and model merging.
+- **[PTIA-MediFinder](https://github.com/marianamalagon11/PTIA-MediFinder)** - AI system that identifies medicines from a photo (OCR, CNN, KNN, and an LLM with RAG).
 - **[TDSE_LLMChain_RAGApplication](https://github.com/marianamalagon11/TDSE_LLMChain_RAGApplication)** - RAG assistant built with Gemini, LangChain, and Chroma over public articles about the 2026 OpenAI–Hugging Face security incident; compares a single-shot RAG chain against a multi-query RAG agent.
-- **[TDSE_NeuralNetworks](https://github.com/marianamalagon11/TDSE_NeuralNetworks)** - Compares a baseline dense network against a custom CNN for facial emotion classification on FER2013, with training and deployment on Amazon SageMaker.
-- **[TDSE_LOGISTIC_REGRESSION](https://github.com/marianamalagon11/TDSE_LOGISTIC_REGRESSION)** - Logistic regression implemented from scratch (no scikit-learn) to predict heart disease risk, including L2 regularization and validation on SageMaker.
-- **[TDSE_REGRESSION](https://github.com/marianamalagon11/TDSE_REGRESSION)** - Linear and polynomial regression built from first principles with vectorized NumPy, applied to stellar mass vs. luminosity data.
+- **[TDSE_NeuralNetworks](https://github.com/marianamalagon11/TDSE_NeuralNetworks)** - Baseline dense network vs. custom CNN for facial emotion classification on FER2013, trained and deployed on Amazon SageMaker.
 
----
+### Software Architecture & Development
 
-### ARSW - Arquitecturas de Software
-
-Labs on concurrency, thread synchronization, and distributed/REST architectures.
-
-- **LAB 1: [ARSW_PARALLELISM_THREADS](https://github.com/marianamalagon11/ARSW_PARALLELISM_THREADS)** - Introduction to Java threads and a parallelized BlackListSearch across N threads, with performance analysis based on Amdahl's law.
-- **LAB 2: [ARSW_Lab_SnakeRace](https://github.com/marianamalagon11/ARSW_Lab_SnakeRace)** - Concurrent Snake game on Java 21 (virtual threads), fixing race conditions, busy-waiting, and unsafe collections, with a pause/resume UI.
-- **LAB 3: [Lab_P1_BluePrints_Java21_API](https://github.com/Valentina-33/Lab_P1_BluePrints_Java21_API)** (with Valentina-33) - REST API for blueprints and points using Java 21 and Spring Boot, with PostgreSQL persistence, API versioning, uniform responses, and OpenAPI/Swagger docs.
-- **LAB 4: [ConcurrentProgramming_Syncrhronization_DeadLocks_ThsSuspension](https://github.com/Valentina-33/ConcurrentProgramming_Syncrhronization_DeadLocks_ThsSuspension)** (with Valentina-33) - Producer/consumer synchronization with wait/notify, and deadlock detection and resolution in an "immortals" concurrency simulator.
+- **[GrowLink](https://github.com/Grow-Link)** - Team platform deployed on Azure: courses with an AI-generated prerequisite roadmap, real-time multiplayer trivia rooms, and Microsoft Entra ID sign-in. I led the Security and Performance quality scenarios. *(Software Architecture course)*
+- **[BadDopoCream](https://github.com/marianamalagon11/BadDopoCream)** - Final object-oriented development project applying SOLID principles and design patterns.
 
 ---
 
 ## Organization
 
-- **[PATRICIA-Ingenierios-del-prompt](https://github.com/PATRICIA-Ingenierios-del-prompt)** — I collaborate on **U•link**, a university platform centered on connection, wellbeing, and inclusion.
+- **[PATRICIA-Ingenierios-del-prompt](https://github.com/PATRICIA-Ingenierios-del-prompt)** — I collaborate on **U•link**, a university platform centered on connection, wellbeing, and inclusion, winner of the **All Stars** contest.
 
 ### U•link (Summary)
 
@@ -147,6 +119,8 @@ Labs on concurrency, thread synchronization, and distributed/REST architectures.
 - **24/7 Wellbeing:** **Mono**, a private emotional support assistant, plus people matching, live location-based events, and a monas album.
 - **Inclusive Design:** Accessibility-oriented interface for users with dyslexia and color blindness.
 - **Architecture Excellence:** Fast, secure, and highly scalable cloud architecture recognized for technical quality.
+
+**My contributions:** the complete web front end with its documentation and user manual, project deliverables, marketing videos and pitch slides, and on the back end the monas album, wellbeing persistence, and fixes.
 
 Repository: <https://github.com/PATRICIA-Ingenierios-del-prompt>
 
@@ -176,4 +150,4 @@ Repository: <https://github.com/PATRICIA-Ingenierios-del-prompt>
 
 ---
 
-*Last updated: September 10, 2026*
+*Last updated: November 22, 2026*
