@@ -26,7 +26,7 @@ I also work on **Software Architecture** (distributed systems, concurrency, clou
 ### Certifications
 - Introduction to Cybersecurity — **Cisco Networking Academy**
 - Ethical Hacking — **HackerMentor**
-- AWS Academy Cloud Security Foundations — **AWS Academy** *(in progress)*
+- AWS Academy Cloud Security Foundations — **AWS Academy**
 
 ---
 
